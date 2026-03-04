@@ -1,2 +1,2 @@
-# ProfilePage1
+# AuthorizationPage1
 This is Profile Page
